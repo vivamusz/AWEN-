@@ -1049,6 +1049,16 @@
     },
     "insomnia": {
       "status": "ambiguous"
+    },
+    "villa": {
+      "status": "ambiguous"
+    },
+    "swaghollywood": {
+      "status": "unclassified",
+      "artist_mbid": "4a392cc4-4001-428e-8a09-96117f57cbec",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/4a392cc4-4001-428e-8a09-96117f57cbec"
     }
   },
   "tracks": {
