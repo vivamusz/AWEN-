@@ -1059,6 +1059,113 @@
       "genre": "",
       "evidence_tags": [],
       "artist_url": "https://musicbrainz.org/artist/4a392cc4-4001-428e-8a09-96117f57cbec"
+    },
+    "feli r": {
+      "status": "not_found"
+    },
+    "dinazir": {
+      "status": "not_found"
+    },
+    "qonyratbay": {
+      "status": "not_found"
+    },
+    "ハートコアホルノユニコーン ii": {
+      "status": "not_found"
+    },
+    "born casual": {
+      "status": "unclassified",
+      "artist_mbid": "5d233702-b44f-47ab-a217-21b529957377",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/5d233702-b44f-47ab-a217-21b529957377"
+    },
+    "adalwolf": {
+      "status": "ambiguous"
+    },
+    "uussll": {
+      "status": "not_found"
+    },
+    "cryderman": {
+      "status": "not_found"
+    },
+    "bradley": {
+      "status": "not_found"
+    },
+    "jocelyn flores xxxtentacion": {
+      "status": "not_found"
+    },
+    "sosi": {
+      "status": "ambiguous"
+    },
+    "reo cragun": {
+      "status": "found",
+      "artist_mbid": "703ec6a2-a36a-47c7-854c-f49825161773",
+      "genre": "R&B / Soul",
+      "evidence_tags": [
+        "alternative r&b"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/703ec6a2-a36a-47c7-854c-f49825161773"
+    },
+    "longlost": {
+      "status": "ambiguous"
+    },
+    "cheprox": {
+      "status": "not_found"
+    },
+    "versaris": {
+      "status": "unclassified",
+      "artist_mbid": "9a3e5cb9-e5ac-4c02-a438-c7616d3f0a2c",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/9a3e5cb9-e5ac-4c02-a438-c7616d3f0a2c"
+    },
+    "5 seconds of summer": {
+      "status": "unclassified",
+      "artist_mbid": "830e5c4e-6b7d-431d-86ab-00c751281dc5",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/830e5c4e-6b7d-431d-86ab-00c751281dc5"
+    },
+    "limp bizkit": {
+      "status": "unclassified",
+      "artist_mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/8f9d6bb2-dba4-4cca-9967-cc02b9f4820c"
+    },
+    "qaraqiri qq": {
+      "status": "not_found"
+    },
+    "famous dex": {
+      "status": "found",
+      "artist_mbid": "c34cfbd6-1df2-4865-96d9-e3bb4fe0577d",
+      "genre": "Hip-Hop / Rap",
+      "evidence_tags": [
+        "hip hop"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/c34cfbd6-1df2-4865-96d9-e3bb4fe0577d"
+    },
+    "chillintrash": {
+      "status": "not_found"
+    },
+    "nightcall": {
+      "status": "ambiguous"
+    },
+    "ryan caraveo": {
+      "status": "found",
+      "artist_mbid": "b99fdd7c-65c7-461e-a485-f31367f286f9",
+      "genre": "Hip-Hop / Rap",
+      "evidence_tags": [
+        "cloud rap"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/b99fdd7c-65c7-461e-a485-f31367f286f9"
+    },
+    "beatrich": {
+      "status": "unclassified",
+      "artist_mbid": "69bcd029-ef29-485a-a076-f9b6c8bbc293",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/69bcd029-ef29-485a-a076-f9b6c8bbc293"
     }
   },
   "tracks": {
@@ -1390,6 +1497,33 @@
         "pop"
       ],
       "artist_url": "https://musicbrainz.org/artist/026c1c22-8d1c-473c-a33f-a27fd02d6975",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1152": {
+      "genre": "R&B / Soul",
+      "evidence_tags": [
+        "alternative r&b"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/703ec6a2-a36a-47c7-854c-f49825161773",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1201": {
+      "genre": "Hip-Hop / Rap",
+      "evidence_tags": [
+        "hip hop"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/c34cfbd6-1df2-4865-96d9-e3bb4fe0577d",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1236": {
+      "genre": "Hip-Hop / Rap",
+      "evidence_tags": [
+        "cloud rap"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/b99fdd7c-65c7-461e-a485-f31367f286f9",
       "curation_confidence": "artist_genre_inference",
       "review_needed": true
     }
