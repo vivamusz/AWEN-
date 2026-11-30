@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T04:10:24+00:00",
+  "generated_at_utc": "2026-11-30T08:31:03+00:00",
   "catalog_tracks": 2369,
   "quarantined_possible_non_songs": 59,
   "public_music_candidates": 2310,
@@ -15,7 +15,7 @@
   "genre_conflicts": 58,
   "cross_source_conflicts": 0,
   "track_level_evidence_assignments": 0,
-  "deezer_album_genre_hints_applied": 46,
+  "deezer_album_genre_hints_applied": 43,
   "apple_verified_metadata": 464,
   "known_albums": 464,
   "known_release_years": 464,
@@ -41,14 +41,14 @@
     "Electronica / Experimental": 36,
     "Folk / Ethno / World": 43,
     "Funk / Disco": 6,
-    "Hip-Hop / Rap": 549,
+    "Hip-Hop / Rap": 548,
     "House": 252,
     "Jazz / Blues": 7,
     "Latin / Brazilian Club": 15,
     "Metal / Punk": 4,
     "Phonk": 22,
     "Pop": 389,
-    "R&B / Soul": 169,
+    "R&B / Soul": 170,
     "Rock / Indie": 177,
     "Synth / Retro Electronic": 7,
     "Techno / Trance": 32,
@@ -64,13 +64,13 @@
     "complete": true
   },
   "musicbrainz_progress": {
-    "next_index": 1055,
-    "artists_checked": 181,
-    "tracks_assigned": 31,
+    "next_index": 1257,
+    "artists_checked": 204,
+    "tracks_assigned": 34,
     "total": 2369,
     "complete": false,
     "last_error": "HTTP Error 503: Service Temporarily Unavailable",
-    "last_error_index": 1055
+    "last_error_index": 1257
   },
   "cross_source_genre_progress": {
     "next_index": 2333,
