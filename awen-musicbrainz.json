@@ -1166,6 +1166,16 @@
       "genre": "",
       "evidence_tags": [],
       "artist_url": "https://musicbrainz.org/artist/69bcd029-ef29-485a-a076-f9b6c8bbc293"
+    },
+    "mass": {
+      "status": "ambiguous"
+    },
+    "villeneuve": {
+      "status": "unclassified",
+      "artist_mbid": "dc90e742-493f-494f-8fe8-f119eea6f3e0",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/dc90e742-493f-494f-8fe8-f119eea6f3e0"
     }
   },
   "tracks": {
