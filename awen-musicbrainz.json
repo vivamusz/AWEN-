@@ -1176,6 +1176,74 @@
       "genre": "",
       "evidence_tags": [],
       "artist_url": "https://musicbrainz.org/artist/dc90e742-493f-494f-8fe8-f119eea6f3e0"
+    },
+    "wyatt": {
+      "status": "ambiguous"
+    },
+    "oklou": {
+      "status": "unclassified",
+      "artist_mbid": "13e2db47-3010-48b8-a8b9-667551f37119",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/13e2db47-3010-48b8-a8b9-667551f37119"
+    },
+    "nick hakim": {
+      "status": "found",
+      "artist_mbid": "21e8f8ef-00d2-4748-be00-451f1f5dfcaa",
+      "genre": "R&B / Soul",
+      "evidence_tags": [
+        "neo soul",
+        "psychedelic soul",
+        "indie soul"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/21e8f8ef-00d2-4748-be00-451f1f5dfcaa"
+    },
+    "tom francis": {
+      "status": "ambiguous"
+    },
+    "ricky nelson": {
+      "status": "unclassified",
+      "artist_mbid": "28d0c272-4d51-4c24-b31f-e20aac2ba7de",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/28d0c272-4d51-4c24-b31f-e20aac2ba7de"
+    },
+    "juicy j": {
+      "status": "ambiguous"
+    },
+    "graves": {
+      "status": "ambiguous"
+    },
+    "ep": {
+      "status": "ambiguous"
+    },
+    "kareem kalokoh": {
+      "status": "unclassified",
+      "artist_mbid": "0da681bf-498a-4774-a776-c4fe305cccd9",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/0da681bf-498a-4774-a776-c4fe305cccd9"
+    },
+    "マ killah": {
+      "status": "not_found"
+    },
+    "all the luck in the world": {
+      "status": "unclassified",
+      "artist_mbid": "14997026-d5f5-420e-abf2-d8cfc88e2ee7",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/14997026-d5f5-420e-abf2-d8cfc88e2ee7"
+    },
+    "kim walker smith": {
+      "status": "found",
+      "artist_mbid": "e96bdc05-e9c7-4020-abb3-6378592f2be8",
+      "genre": "Rock / Indie",
+      "evidence_tags": [
+        "christian rock",
+        "rock",
+        "soft rock"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/e96bdc05-e9c7-4020-abb3-6378592f2be8"
     }
   },
   "tracks": {
@@ -1534,6 +1602,28 @@
         "cloud rap"
       ],
       "artist_url": "https://musicbrainz.org/artist/b99fdd7c-65c7-461e-a485-f31367f286f9",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1301": {
+      "genre": "R&B / Soul",
+      "evidence_tags": [
+        "neo soul",
+        "psychedelic soul",
+        "indie soul"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/21e8f8ef-00d2-4748-be00-451f1f5dfcaa",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1410": {
+      "genre": "Rock / Indie",
+      "evidence_tags": [
+        "christian rock",
+        "rock",
+        "soft rock"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/e96bdc05-e9c7-4020-abb3-6378592f2be8",
       "curation_confidence": "artist_genre_inference",
       "review_needed": true
     }
