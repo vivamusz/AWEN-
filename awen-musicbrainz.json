@@ -1244,6 +1244,25 @@
         "soft rock"
       ],
       "artist_url": "https://musicbrainz.org/artist/e96bdc05-e9c7-4020-abb3-6378592f2be8"
+    },
+    "prey": {
+      "status": "ambiguous"
+    },
+    "yuko": {
+      "status": "ambiguous"
+    },
+    "frank sinatra": {
+      "status": "found",
+      "artist_mbid": "197450cd-0124-4164-b723-3c22dd16494d",
+      "genre": "Jazz / Blues",
+      "evidence_tags": [
+        "jazz",
+        "vocal jazz"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/197450cd-0124-4164-b723-3c22dd16494d"
+    },
+    "tysm": {
+      "status": "ambiguous"
     }
   },
   "tracks": {
@@ -1624,6 +1643,16 @@
         "soft rock"
       ],
       "artist_url": "https://musicbrainz.org/artist/e96bdc05-e9c7-4020-abb3-6378592f2be8",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1442": {
+      "genre": "Jazz / Blues",
+      "evidence_tags": [
+        "jazz",
+        "vocal jazz"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/197450cd-0124-4164-b723-3c22dd16494d",
       "curation_confidence": "artist_genre_inference",
       "review_needed": true
     }
