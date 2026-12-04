@@ -1280,6 +1280,16 @@
       "genre": "",
       "evidence_tags": [],
       "artist_url": "https://musicbrainz.org/artist/a458f2e2-c4df-4989-9d73-3151a7e6d1f4"
+    },
+    "louise rademakers": {
+      "status": "unclassified",
+      "artist_mbid": "517fae88-a597-445e-ad5e-c31743991c83",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/517fae88-a597-445e-ad5e-c31743991c83"
+    },
+    "kornilov": {
+      "status": "not_found"
     }
   },
   "tracks": {
