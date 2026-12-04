@@ -1,9 +1,9 @@
 {
-  "next_index": 1479,
-  "artists_checked": 222,
+  "next_index": 1535,
+  "artists_checked": 225,
   "tracks_assigned": 37,
   "total": 2369,
   "complete": false,
   "last_error": "HTTP Error 503: Service Temporarily Unavailable",
-  "last_error_index": 1479
+  "last_error_index": 1535
 }
