@@ -1290,6 +1290,16 @@
     },
     "kornilov": {
       "status": "not_found"
+    },
+    "ethansroom": {
+      "status": "unclassified",
+      "artist_mbid": "19668395-5224-4573-b7d7-f167838dc0f7",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/19668395-5224-4573-b7d7-f167838dc0f7"
+    },
+    "oglλk": {
+      "status": "not_found"
     }
   },
   "tracks": {
