@@ -1300,6 +1300,24 @@
     },
     "oglλk": {
       "status": "not_found"
+    },
+    "vassh": {
+      "status": "unclassified",
+      "artist_mbid": "00c54704-7b45-415c-b299-452ffbe2c439",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/00c54704-7b45-415c-b299-452ffbe2c439"
+    },
+    "skinny dipp": {
+      "status": "found",
+      "artist_mbid": "e1b14f97-95c8-4004-ad6a-278e65ce3a2b",
+      "genre": "Funk / Disco",
+      "evidence_tags": [
+        "disco",
+        "funk",
+        "nu disco"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/e1b14f97-95c8-4004-ad6a-278e65ce3a2b"
     }
   },
   "tracks": {
@@ -1690,6 +1708,17 @@
         "vocal jazz"
       ],
       "artist_url": "https://musicbrainz.org/artist/197450cd-0124-4164-b723-3c22dd16494d",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-1607": {
+      "genre": "Funk / Disco",
+      "evidence_tags": [
+        "disco",
+        "funk",
+        "nu disco"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/e1b14f97-95c8-4004-ad6a-278e65ce3a2b",
       "curation_confidence": "artist_genre_inference",
       "review_needed": true
     }
