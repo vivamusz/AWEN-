@@ -1394,6 +1394,42 @@
     },
     "25hz teeflii": {
       "status": "not_found"
+    },
+    "nuages": {
+      "status": "ambiguous"
+    },
+    "ʙᴠᴅ ᴋᴜʟᴛ": {
+      "status": "not_found"
+    },
+    "mario joy": {
+      "status": "unclassified",
+      "artist_mbid": "e49ba5be-af24-4d73-88fd-abd3bbe27c33",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/e49ba5be-af24-4d73-88fd-abd3bbe27c33"
+    },
+    "unknown beat": {
+      "status": "not_found"
+    },
+    "oddity": {
+      "status": "ambiguous"
+    },
+    "nicebeatzprod": {
+      "status": "unclassified",
+      "artist_mbid": "fd719b72-5a0d-4252-9145-d53a9379b386",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/fd719b72-5a0d-4252-9145-d53a9379b386"
+    },
+    "vintage beats": {
+      "status": "not_found"
+    },
+    "conect": {
+      "status": "unclassified",
+      "artist_mbid": "74e7f605-3364-44ea-b29e-55416bcc4472",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/74e7f605-3364-44ea-b29e-55416bcc4472"
     }
   },
   "tracks": {
