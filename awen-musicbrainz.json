@@ -1475,6 +1475,16 @@
       "genre": "",
       "evidence_tags": [],
       "artist_url": "https://musicbrainz.org/artist/1b10367b-d22d-45b6-aa73-3f634988d0c6"
+    },
+    "the kitchen songs": {
+      "status": "unclassified",
+      "artist_mbid": "553f60f4-0c4b-4cbe-a830-390a94c90057",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/553f60f4-0c4b-4cbe-a830-390a94c90057"
+    },
+    "sola": {
+      "status": "ambiguous"
     }
   },
   "tracks": {
