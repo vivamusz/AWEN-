@@ -1485,6 +1485,61 @@
     },
     "sola": {
       "status": "ambiguous"
+    },
+    "zankyou": {
+      "status": "unclassified",
+      "artist_mbid": "c88f73e9-cc68-4f8f-abce-06c2b67bb075",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/c88f73e9-cc68-4f8f-abce-06c2b67bb075"
+    },
+    "far in gate": {
+      "status": "unclassified",
+      "artist_mbid": "06c2f6c4-6f8f-487f-9520-4abd8d89aa2d",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/06c2f6c4-6f8f-487f-9520-4abd8d89aa2d"
+    },
+    "ellowave": {
+      "status": "not_found"
+    },
+    "yagami": {
+      "status": "not_found"
+    },
+    "yael naim": {
+      "status": "found",
+      "artist_mbid": "def226b0-7990-4b38-ab1a-7740461844dc",
+      "genre": "Folk / Ethno / World",
+      "evidence_tags": [
+        "folk",
+        "indie folk"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/def226b0-7990-4b38-ab1a-7740461844dc"
+    },
+    "артур төлепов": {
+      "status": "not_found"
+    },
+    "malika samay": {
+      "status": "not_found"
+    },
+    "big jackson": {
+      "status": "unclassified",
+      "artist_mbid": "7d33e983-0028-4914-bc24-d87451e16239",
+      "genre": "",
+      "evidence_tags": [],
+      "artist_url": "https://musicbrainz.org/artist/7d33e983-0028-4914-bc24-d87451e16239"
+    },
+    "gnash": {
+      "status": "ambiguous"
+    },
+    "dabro remix": {
+      "status": "not_found"
+    },
+    "19 28 id": {
+      "status": "not_found"
+    },
+    "43 57 id": {
+      "status": "not_found"
     }
   },
   "tracks": {
@@ -1886,6 +1941,16 @@
         "nu disco"
       ],
       "artist_url": "https://musicbrainz.org/artist/e1b14f97-95c8-4004-ad6a-278e65ce3a2b",
+      "curation_confidence": "artist_genre_inference",
+      "review_needed": true
+    },
+    "awen-2063": {
+      "genre": "Folk / Ethno / World",
+      "evidence_tags": [
+        "folk",
+        "indie folk"
+      ],
+      "artist_url": "https://musicbrainz.org/artist/def226b0-7990-4b38-ab1a-7740461844dc",
       "curation_confidence": "artist_genre_inference",
       "review_needed": true
     }
