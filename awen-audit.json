@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T22:20:31+00:00",
+  "generated_at_utc": "2026-12-09T07:07:08+00:00",
   "catalog_tracks": 2369,
   "quarantined_possible_non_songs": 59,
   "public_music_candidates": 2310,
-  "with_provisional_or_confirmed_genre": 2131,
-  "without_genre": 238,
+  "with_provisional_or_confirmed_genre": 2132,
+  "without_genre": 237,
   "manual_genre_assignments": 7,
   "official_apple_genre_assignments": 209,
-  "provisional_genre_assignments": 1915,
+  "provisional_genre_assignments": 1916,
   "possible_non_music_rows": 59,
   "duplicate_groups": 47,
   "tracks_in_duplicate_groups": 104,
@@ -39,7 +39,7 @@
     "Country": 4,
     "Drum & Bass / UK Bass": 10,
     "Electronica / Experimental": 36,
-    "Folk / Ethno / World": 43,
+    "Folk / Ethno / World": 44,
     "Funk / Disco": 7,
     "Hip-Hop / Rap": 548,
     "House": 252,
@@ -64,13 +64,13 @@
     "complete": true
   },
   "musicbrainz_progress": {
-    "next_index": 2026,
-    "artists_checked": 268,
-    "tracks_assigned": 38,
+    "next_index": 2125,
+    "artists_checked": 280,
+    "tracks_assigned": 39,
     "total": 2369,
     "complete": false,
     "last_error": "HTTP Error 503: Service Temporarily Unavailable",
-    "last_error_index": 2026
+    "last_error_index": 2125
   },
   "cross_source_genre_progress": {
     "next_index": 2333,

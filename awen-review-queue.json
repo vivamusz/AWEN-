@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T22:20:31+00:00",
+  "generated_at_utc": "2026-12-09T07:07:08+00:00",
   "description": "Текущая очередь редакторской проверки AWEN. Не удалять песни автоматически.",
   "counts": {
     "total": 2369,
-    "needs_genre": 238,
+    "needs_genre": 237,
     "possible_import_errors": 59,
     "duplicate_groups": 47,
     "tracks_in_duplicate_groups": 104,
@@ -3697,14 +3697,6 @@
       "id": "awen-2062",
       "artist": "QsensX",
       "title": "#46",
-      "issues": [
-        "genre_not_identified"
-      ]
-    },
-    {
-      "id": "awen-2063",
-      "artist": "yael naim",
-      "title": "toxic (thvn remix)",
       "issues": [
         "genre_not_identified"
       ]
