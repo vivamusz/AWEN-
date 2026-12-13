@@ -1,0 +1,19 @@
+.awen-queue-panel {
+  position: fixed; right: 12px; bottom: calc(var(--player, 86px) + 12px); width: min(360px, 92vw);
+  max-height: 60vh; background: #23202c; border: 1px solid #584466; border-radius: 14px;
+  z-index: 15; display: flex; flex-direction: column; box-shadow: 0 12px 40px #0008; overflow: hidden;
+}
+.awen-queue-panel.hidden { display: none; }
+.awen-queue-header { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid #3c3544; }
+.awen-queue-controls { display: flex; gap: 8px; padding: 10px 14px; flex-wrap: wrap; }
+.awen-queue-list { overflow-y: auto; flex: 1; }
+.awen-q-item { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-bottom: 1px solid #ffffff0a; cursor: pointer; }
+.awen-q-item.current { background: #30263e; }
+.awen-q-item:hover { background: #2a2631; }
+.awen-q-num { color: #a5a3b5; font-size: 12px; width: 20px; }
+.awen-q-info { flex: 1; min-width: 0; }
+.awen-q-title { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.awen-q-artist { font-size: 11px; color: #a5a3b5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 720px) {
+  .awen-queue-panel { right: 0; left: 0; bottom: var(--player, 104px); width: 100%; max-height: 50vh; border-radius: 14px 14px 0 0; }
+}
