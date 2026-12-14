@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-13T21:45:35+00:00",
+  "generated_at_utc": "2026-12-14T08:16:05+00:00",
   "catalog_tracks": 2369,
   "quarantined_possible_non_songs": 59,
   "public_music_candidates": 2310,
@@ -64,13 +64,11 @@
     "complete": true
   },
   "musicbrainz_progress": {
-    "next_index": 2346,
-    "artists_checked": 308,
+    "next_index": 2369,
+    "artists_checked": 310,
     "tracks_assigned": 39,
     "total": 2369,
-    "complete": false,
-    "last_error": "HTTP Error 503: Service Temporarily Unavailable",
-    "last_error_index": 2346
+    "complete": true
   },
   "cross_source_genre_progress": {
     "next_index": 2333,
